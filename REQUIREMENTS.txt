@@ -1,3 +1,2 @@
-
-npcap
-
+For only the EXE file you need NPCAP link for download:https://npcap.com/#download from here select Npcap 1.90 installer and when in the installer select the Winpcap option
+For the python code you need: python colorama scapy npcap 
